@@ -1,5 +1,5 @@
 import streamlit as st
-st.title("Welcome to Indian Airline Webpage")
+st.title("Welcome to Indian Airline Web page")
 st.header("Indian Airlines Feedback Form")
 name = st.text_input(" Enter your name")
 gender = st.selectbox(" Select your gender", ["Male", "Female", "Other"])
