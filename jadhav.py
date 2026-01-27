@@ -1,4 +1,5 @@
 import streamlit as st
+st.logo("C:\\Users\\admin\\Kamlesh\\Car\\artifacts\\images")
 st.title("Welcome to Indian Airline Web page")
 st.header("Indian Airlines Feedback Form")
 name = st.text_input(" Enter your name")
