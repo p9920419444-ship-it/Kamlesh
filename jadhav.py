@@ -1,5 +1,5 @@
 import streamlit as st
-st.image("artifacts\images\image001.png")
+st.image("artifacts/images/image001.png")
 st.title("Welcome to Indian Airline Web page")
 st.header("Indian Airlines Feedback Form")
 name = st.text_input(" Enter your name")
