@@ -6,4 +6,4 @@ name = st.text_input(" Enter your name")
 gender = st.selectbox(" Select your gender", ["Male", "Female", "Other"])
 comments = st.text_area(" Any additional comments or suggestions?") 
 if st.button("Submit"):
-    st.success("Thank you for your feedback!")
+    st.switch_page('pages/form_feedback.py')
